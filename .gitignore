@@ -1,4 +1,37 @@
+# Python
 __pycache__/
-.pytest_cache/
-*.pyc
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual envs and secrets
 .venv/
+venv/
+.env
+.env.*
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Generated outputs (keeps the empty folder)
+**/out/*
+!**/out/.gitkeep
+
+# Model weights and data
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+data/
+
+# Editor and OS
+pyrightconfig.json
+.vscode/
+.zed/
+.idea/
+.DS_Store
+Thumbs.db
