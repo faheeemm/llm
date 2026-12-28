@@ -3,7 +3,7 @@
 # verifies masking behavior
 
 import torch
-from part_1.attn_mask import causal_mask
+from attn_mask import causal_mask
 
 
 def test_causal_mask_shape():

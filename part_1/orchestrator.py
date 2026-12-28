@@ -51,8 +51,7 @@ def main():
     
     run("python attn_numpy_demo.py")
 
-    run("python -m pytest -q tests/test_attn_math.py")
-    run("python -m pytest -q tests/test_causal_mask.py")
+    run("python -m pytest -q tests")
 
     run("python demo_mha_shapes.py")
 

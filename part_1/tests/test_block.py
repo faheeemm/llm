@@ -1,6 +1,6 @@
 
 import torch
-from part_1.block import Block
+from block import Block
 
 
 def test_block_output_shape():

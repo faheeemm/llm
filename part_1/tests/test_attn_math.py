@@ -5,7 +5,7 @@
 import torch
 import math
 
-from part_1.single_head import SingleHead
+from single_head import SingleHead
 
 
 def test_attention_output_shape():
