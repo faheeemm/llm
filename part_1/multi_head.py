@@ -1,6 +1,4 @@
 # 1.4 multi-head attention (with shape tracing)
-# TODO: implement
-# 1.4 multi-head attention (with shape tracing)
 import torch
 from attn_mask import causal_mask
 from torch import nn

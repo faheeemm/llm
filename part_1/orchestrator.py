@@ -16,13 +16,6 @@
 #     tests/
 #       test_attn_math.py             # correctness: tiny example vs PyTorch single-head
 #       test_causal_mask.py           # verifies masking behavior
-#
-# NOTE ON IMPORTS
-# ----------------
-# All imports are LOCAL. Run from inside `part_1/`.
-# Example quickstart (CPU ok):
-#   cd part_1
-#   python orchestrator.py --visualize
 
 
 import argparse

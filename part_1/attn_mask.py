@@ -1,6 +1,4 @@
 # causal mask helpers
-# TODO: implement
-# causal mask helpers
 import torch
 
 

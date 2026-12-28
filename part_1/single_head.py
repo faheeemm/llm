@@ -1,6 +1,4 @@
 # 1.3 single attention head (PyTorch)
-# TODO: implement
-# 1.3 single attention head (PyTorch)
 import torch
 from attn_mask import causal_mask
 from torch import nn

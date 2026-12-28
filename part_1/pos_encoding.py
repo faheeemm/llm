@@ -1,8 +1,4 @@
 # 1.1 positional encodings (learned + sinusoidal)
-# TODO: implement
-
-# 1.1 positional encodings (learned + sinusoidal)
-
 import torch
 from torch import nn
 

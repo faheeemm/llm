@@ -1,8 +1,4 @@
 # plotting helpers (matrices & attention maps)
-# TODO: implement
-
-# plotting helpers (matrices & attention maps)
-
 import numpy as np
 import torch
 import matplotlib.pyplot as plt

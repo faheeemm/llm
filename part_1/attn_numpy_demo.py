@@ -1,6 +1,4 @@
 # 1.2 self-attention math with tiny numbers (NumPy)
-# TODO: implement
-# 1.2 self-attention math with tiny numbers (NumPy)
 import numpy as np
 
 

@@ -1,7 +1,5 @@
 # verifies masking behavior
 
-# verifies masking behavior
-
 import torch
 from attn_mask import causal_mask
 

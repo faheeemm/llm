@@ -1,6 +1,4 @@
 # 1.5 feed-forward network (GELU, width = mult*d_model)
-# TODO: implement
-# 1.5 feed-forward network (GELU, width = mult*d_model)
 import torch
 from torch import nn
 

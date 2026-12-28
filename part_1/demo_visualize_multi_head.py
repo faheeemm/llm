@@ -1,7 +1,4 @@
 # saves attention heatmaps per head (grid)
-# TODO: implement
-
-# saves attention heatmaps per head (grid)
 # saves actual attention heatmaps per head (grid)
 
 import torch

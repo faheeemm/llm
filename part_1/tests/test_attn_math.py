@@ -1,7 +1,5 @@
 # correctness: tiny example vs PyTorch single-head
 
-# correctness: tiny example vs PyTorch single-head
-
 import torch
 import math
 

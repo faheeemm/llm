@@ -1,6 +1,4 @@
 # 1.6 Transformer block (residuals + LayerNorm)
-# TODO: implement
-# 1.6 Transformer block (residuals + LayerNorm)
 import torch
 from ffn import FeedForward
 from multi_head import MultiHead
