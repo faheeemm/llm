@@ -1,4 +1,4 @@
-# LLM from Scratch
+# LLM
 
 ```bash
 pip install -r requirements.txt
